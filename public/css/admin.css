@@ -1,0 +1,302 @@
+/* ========================================
+   JUF - Admin Panel Styles
+   ======================================== */
+
+/* Admin Layout */
+.admin-layout {
+    min-height: 100vh;
+    background: var(--gray-200);
+}
+
+/* Admin Navbar */
+.admin-nav {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: var(--shadow-md);
+}
+
+.admin-nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.admin-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+}
+
+/* Admin Tabs */
+.admin-tabs {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background: var(--gray-200);
+    border-radius: var(--radius-lg);
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+}
+
+.admin-tab {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+    color: var(--gray-700);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.admin-tab:hover {
+    background: var(--white);
+    color: var(--dark);
+}
+
+.admin-tab.active {
+    background: #e74c3c;
+    color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+/* Admin Content */
+.admin-content {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+/* Order Card (Admin) */
+.admin-order-card {
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    transition: var(--transition);
+}
+
+.admin-order-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.order-card-info h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 0.25rem;
+}
+
+.order-card-info p {
+    font-size: 0.875rem;
+    color: var(--gray-700);
+    margin: 0;
+}
+
+.order-card-total {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.order-card-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.order-card-actions select {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius);
+}
+
+/* QC Form */
+.qc-form {
+    background: var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.qc-form h3 {
+    font-size: 1.125rem;
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+.qc-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.qc-checklist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.qc-checklist label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.qc-checklist input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+}
+
+/* Stock Grid */
+.stock-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stock-card {
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    text-align: center;
+}
+
+.stock-card h4 {
+    font-size: 1rem;
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+}
+
+.stock-value {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.stock-value.good { color: var(--success); }
+.stock-value.warning { color: var(--warning); }
+.stock-value.danger { color: var(--danger); }
+
+/* Stock Form */
+.stock-form {
+    background: var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.stock-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+/* Distribution Card */
+.distribution-card {
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.distribution-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.distribution-header h4 {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.distribution-items {
+    font-size: 0.875rem;
+    color: var(--gray-700);
+}
+
+/* Financial Table */
+.financial-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.financial-table th {
+    background: var(--gray-200);
+    padding: 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.financial-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--gray-400);
+}
+
+.financial-table tr:hover {
+    background: var(--gray-200);
+}
+
+.income { color: var(--success); font-weight: 600; }
+.expense { color: var(--danger); font-weight: 600; }
+
+/* Financial Form */
+.financial-form {
+    background: var(--gray-200);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.financial-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+@media (max-width: 900px) {
+    .qc-form-grid,
+    .stock-form-grid,
+    .financial-form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stock-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .qc-form-grid,
+    .stock-form-grid,
+    .financial-form-grid {
+        grid-template-columns: 1fr;
+    }
+}

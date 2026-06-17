@@ -1,0 +1,270 @@
+/* ========================================
+   JUF - Owner Dashboard Styles
+   ======================================== */
+
+/* Owner Layout */
+.owner-layout {
+    min-height: 100vh;
+    background: var(--gray-200);
+}
+
+/* Owner Navbar */
+.owner-nav {
+    background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: var(--shadow-md);
+}
+
+.owner-nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.owner-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.owner-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.summary-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+    font-size: 0.875rem;
+    color: var(--gray-700);
+    margin-bottom: 0.5rem;
+}
+
+.summary-card .amount {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.summary-card .amount.income { color: var(--success); }
+.summary-card .amount.expense { color: var(--danger); }
+.summary-card .amount.profit { color: #9b59b6; }
+.summary-card .amount.negative { color: var(--danger); }
+
+/* Charts Grid */
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.chart-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.chart-card h3 {
+    font-size: 1.125rem;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--gray-400);
+}
+
+/* Vegetable Popularity */
+.veg-popularity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.veg-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.veg-item-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+}
+
+.veg-item-name {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.veg-item-value {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.veg-progress {
+    height: 12px;
+    background: var(--gray-400);
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.veg-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+    border-radius: 9999px;
+    transition: width 0.5s ease;
+}
+
+/* Mitra Performance */
+.mitra-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.mitra-card {
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius);
+    padding: 1rem;
+}
+
+.mitra-card h4 {
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 0.5rem;
+}
+
+.mitra-stats {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.875rem;
+}
+
+.mitra-sold { color: var(--success); font-weight: 600; }
+.mitra-returned { color: var(--danger); font-weight: 600; }
+
+/* Financial Timeline */
+.timeline-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.timeline-table th {
+    background: var(--gray-200);
+    padding: 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.timeline-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--gray-400);
+}
+
+.timeline-table tr:hover {
+    background: var(--gray-200);
+}
+
+.timeline-income { color: var(--success); font-weight: 600; }
+.timeline-expense { color: var(--danger); font-weight: 600; }
+
+/* Recent Orders */
+.recent-orders {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.recent-orders h3 {
+    font-size: 1.125rem;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--gray-400);
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid var(--gray-400);
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.order-item:hover {
+    background: var(--gray-200);
+}
+
+.order-item-info h4 {
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 0.25rem;
+}
+
+.order-item-info p {
+    font-size: 0.875rem;
+    color: var(--gray-700);
+    margin: 0;
+}
+
+.order-item-right {
+    text-align: right;
+}
+
+.order-item-total {
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.25rem;
+}
+
+@media (max-width: 900px) {
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .order-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .order-item-right {
+        text-align: left;
+    }
+}
